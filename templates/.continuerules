@@ -1,0 +1,18 @@
+# Project rules for the LocalAI assistant. Copy into the repo root (add-project.bat does this) and edit.
+
+Project: <name> — <one line about what it does>
+Stack: <e.g. Next.js 15 App Router, TypeScript, Tailwind v4, Prisma + PostgreSQL>
+Package manager: <npm | pnpm>
+
+Commands:
+- dev:   npm run dev   (http://localhost:3000)
+- lint:  npm run lint
+- build: npm run build
+- test:  npm test
+
+Conventions:
+- Components in src/components, PascalCase file names.
+- Server code validates input with <zod | ...>.
+- Use the existing UI components before creating new ones.
+
+Do not touch: .env*, migrations already applied, generated files (prisma client, .next).

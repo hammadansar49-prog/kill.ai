@@ -1,0 +1,9 @@
+[
+  { "name": "nextjs",     "repo": "https://github.com/vercel/next.js",                 "path": "docs",                           "ref": "" },
+  { "name": "react",      "repo": "https://github.com/reactjs/react.dev",              "path": "src/content",                    "ref": "" },
+  { "name": "typescript", "repo": "https://github.com/microsoft/TypeScript-Website",   "path": "packages/documentation/copy/en", "ref": "" },
+  { "name": "tailwind",   "repo": "https://github.com/tailwindlabs/tailwindcss.com",   "path": "src",                            "ref": "" },
+  { "name": "node",       "repo": "https://github.com/nodejs/node",                    "path": "doc/api",                        "ref": "" },
+  { "name": "prisma",     "repo": "https://github.com/prisma/docs",                    "path": "content",                        "ref": "" },
+  { "name": "electron",   "repo": "https://github.com/electron/electron",              "path": "docs",                           "ref": "" }
+]

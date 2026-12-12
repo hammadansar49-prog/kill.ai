@@ -1,0 +1,53 @@
+{
+  "_comment": "One place for all settings. Paths are relative to this folder unless absolute. 'auto' quant = pick by detected RAM.",
+  "host": "127.0.0.1",
+  "quant": "auto",
+  "main": {
+    "enabled": true,
+    "name": "qwen3-coder",
+    "port": 8080,
+    "repo": "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
+    "files": {
+      "16": "Qwen3-Coder-30B-A3B-Instruct-Q3_K_M.gguf",
+      "32": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf"
+    },
+    "ctx": 32768,
+    "ngl": 99,
+    "n_cpu_moe": 30,
+    "threads": 4,
+    "kv_cache_type": "q8_0",
+    "flash_attn": "on",
+    "sampling": { "temp": 0.7, "top_p": 0.8, "top_k": 20, "repeat_penalty": 1.05 }
+  },
+  "fast": {
+    "enabled": false,
+    "name": "qwen2.5-coder-7b",
+    "port": 8080,
+    "repo": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF",
+    "file": "Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf",
+    "ctx": 16384,
+    "ngl": 99,
+    "threads": 4
+  },
+  "autocomplete": {
+    "enabled": true,
+    "name": "qwen2.5-coder-1.5b",
+    "port": 8081,
+    "repo": "bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "file": "Qwen2.5-Coder-1.5B-Instruct-Q4_K_M.gguf",
+    "ctx": 4096,
+    "ngl": 99,
+    "threads": 2
+  },
+  "embed": {
+    "enabled": true,
+    "name": "nomic-embed",
+    "port": 8082,
+    "repo": "nomic-ai/nomic-embed-text-v1.5-GGUF",
+    "file": "nomic-embed-text-v1.5.Q8_0.gguf",
+    "ctx": 8192,
+    "ngl": 0,
+    "threads": 2
+  },
+  "web_search": false
+}

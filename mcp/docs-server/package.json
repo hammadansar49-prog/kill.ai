@@ -1,0 +1,12 @@
+{
+  "name": "localai-docs-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline MCP server that searches downloaded framework docs",
+  "main": "index.js",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "zod": "^3.25.0"
+  }
+}
